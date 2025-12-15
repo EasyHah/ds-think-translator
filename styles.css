@@ -1,0 +1,100 @@
+/* 注入的摘要卡片样式 */
+.ds-translator-card {
+  background-color: #f0fdf4; /* 浅绿色背景 */
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: relative;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.ds-translator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #dcfce7;
+  padding-bottom: 8px;
+}
+
+.ds-translator-title {
+  font-weight: bold;
+  color: #166534;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ds-translator-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ds-btn {
+  background-color: #fff;
+  border: 1px solid #166534;
+  color: #166534;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ds-btn:hover {
+  background-color: #166534;
+  color: white;
+}
+
+.ds-btn-primary {
+  background-color: #166534;
+  color: white;
+}
+
+.ds-btn-primary:hover {
+  background-color: #14532d;
+}
+
+.ds-translator-content {
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ds-translator-section {
+  margin-bottom: 8px;
+}
+
+.ds-translator-label {
+  font-weight: bold;
+  color: #047857;
+  font-size: 12px;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.ds-loading {
+  color: #6b7280;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ds-error {
+  color: #dc2626;
+  background-color: #fef2f2;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* 隐藏原始思考内容的类 (可选) */
+.ds-hidden {
+  display: none !important;
+}
